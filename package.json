@@ -1,0 +1,29 @@
+{
+  "name": "quiz-forge:-exportador-lms",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx server.ts",
+    "build": "vite build",
+    "start": "tsx server.ts"
+  },
+  "dependencies": {
+    "@google/genai": "^1.44.0",
+    "express": "^5.3.0",
+    "jszip": "3.10.1",
+    "katex": "0.16.11",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "tsx": "^4.23.15",
+    "uuid": "^11.1.0",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/katex": "^0.16.8",
+    "@types/node": "^22.14.0",
+    "typescript": "~5.7.2",
+    "vite": "^6.2.0"
+  }
+}

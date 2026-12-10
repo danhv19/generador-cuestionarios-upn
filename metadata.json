@@ -1,0 +1,9 @@
+{
+  "name": "Remix GENERADOR DE CUESTIONARIOS -  PILOTO 2026-2",
+  "description": "Plataforma de generación automática de exámenes mediante Inteligencia Artificial (Gemini 2.0). Carga archivos PDF y exporta cuestionarios listos para Blackboard, Moodle y Canvas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ],
+  "prompt": "Ayúdame a generar un examen variado basado en un archivo PDF para subirlo a un LMS."
+}
